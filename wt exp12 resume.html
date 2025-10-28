@@ -1,0 +1,272 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Nidhi Shah| Web Resume</title> 
+  <style> 
+    * { 
+      margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+      font-family: "Poppins", sans-serif; 
+    } 
+ 
+    body { 
+      background: linear-gradient(135deg, #f5e6ff, #2cbdd0); 
+      color: #333; 
+      display: flex; 
+      justify-content: center; 
+      align-items: center; 
+      min-height: 100vh; 
+      padding: 40px; 
+    } 
+ 
+    .resume-container { 
+      background: #ffffff; 
+      border-radius: 15px; 
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); 
+      padding: 40px; 
+ 
+      max-width: 800px; 
+      width: 100%; 
+      transition: transform 0.3s ease; 
+    } 
+ 
+    .resume-container:hover { 
+      transform: scale(1.01); 
+    } 
+ 
+    header { 
+      text-align: center; 
+      margin-bottom: 30px; 
+    } 
+ 
+    header h1 { 
+      color: #e01071; 
+      font-size: 2em; 
+    } 
+ 
+    header h3 { 
+      color: #af629e; 
+      margin-bottom: 5px; 
+    } 
+ 
+    .contact-info p { 
+      margin: 4px 0; 
+    } 
+ 
+    a { 
+      color: #b945d8; 
+      text-decoration: none; 
+      font-weight: 500; 
+    } 
+ 
+    a:hover { 
+      text-decoration: underline; 
+    } 
+ 
+    section { 
+      margin-bottom: 25px; 
+    } 
+ 
+ 
+    h2 { 
+      color: #ad64ca; 
+      border-bottom: 2px solid #e1bee7; 
+      display: inline-block; 
+      margin-bottom: 10px; 
+      padding-bottom: 3px; 
+    } 
+ 
+    ul { 
+      list-style: none; 
+      padding-left: 10px; 
+    } 
+ 
+    li { 
+      margin: 6px 0; 
+    } 
+ 
+    button { 
+      background-color: #b162b5; 
+      color: white; 
+      border: none; 
+      border-radius: 8px; 
+      padding: 8px 15px; 
+      cursor: pointer; 
+      font-size: 0.9em; 
+      transition: background 0.3s ease; 
+      margin-top: 8px; 
+    } 
+ 
+    button:hover { 
+      background-color: #e224bf; 
+    } 
+ 
+    .skills { 
+      display: flex; 
+      flex-wrap: wrap; 
+      gap: 10px; 
+    } 
+ 
+    .skill { 
+      background-color: #ede7f6; 
+      color: #ea17ca; 
+ 
+      padding: 6px 12px; 
+      border-radius: 15px; 
+      font-size: 0.9em; 
+      cursor: pointer; 
+      transition: all 0.3s ease; 
+      border: 1px solid transparent; 
+    } 
+ 
+    .skill:hover { 
+      background-color: #d1c4e9; 
+      border-color: #9575cd; 
+      transform: scale(1.05); 
+    } 
+ 
+    footer { 
+      text-align: center; 
+      margin-top: 30px; 
+      font-size: 0.9em; 
+      color: #777; 
+    } 
+ 
+    #downloadBtn { 
+      display: block; 
+      margin: 20px auto; 
+      background-color: #780d7c; 
+      padding: 10px 25px; 
+      border-radius: 10px; 
+      font-size: 1em; 
+      font-weight: bold; 
+    } 
+ 
+    #downloadBtn:hover { 
+      background-color: #6c115b; 
+    } 
+  </style> 
+</head> 
+ 
+<body> 
+  <div class="resume-container" id="resume"> 
+    <header> 
+      <h1>Nidhi Shah</h1> 
+      <h3>Second Year Computer Engineering Student</h3> 
+ 
+      <div class="contact-info"> 
+        <p>
+ 📞
+ 702133XXXX | 
+✉
+ nidhi.shah24@sakec.ac.in</p> 
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a> | 
+        <a href="https://github.com/Rujuta-salvi" target="_blank">GitHub</a> 
+      </div> 
+    </header> 
+ 
+    <section class="about"> 
+      <h2>About Me</h2> 
+      <p>I'm a passionate Computer Engineering student eager to explore 
+software development, UI design, and data visualization. I enjoy solving 
+real-world problems through creative coding and modern web technologies.</p> 
+    </section> 
+ 
+    <section class="education"> 
+      <h2>Education</h2> 
+      <ul> 
+        <li><strong>10th (SSC):</strong> 93.00% (2022)</li> 
+        <li><strong>12th (HSC Science):</strong> 77.67% PCM(2024)</li> 
+        <li><strong>BTech in Computer Engineering:</strong> Shah & Anchor 
+Kutchhi Engineering College, Mumbai (2024 - Present)</li> 
+      </ul> 
+    </section> 
+ 
+    <section class="experience"> 
+      <h2>Skills</h2> 
+      <ul> 
+        <li><strong> </strong> HTML, CSS, C , Java , Javascript</li> 
+        
+      </ul> 
+      
+    </section> 
+ 
+
+ 
+    <section class="projects"> 
+      <h2>Projects</h2> 
+      <ul> 
+        <li><strong>MindBody Manifesto:</strong> A daily wellness tracker 
+built using React and Chart.js. 
+          <button 
+onclick="openProject('https://github.com/Rujuta-salvi/JAVASCRIPT_MindBody_Mani
+ festo.git')">View</button>                             
+        </li> 
+        <li><strong>Operating System learning Website</strong> A learning 
+website to learn Operating System Topics using HTML, CSS, JS. 
+          <button 
+onclick="openProject('https://github.com/Rujuta-salvi/Operating-System-Learnin
+ g-Website.git')">View</button> 
+        </li> 
+        <li><strong>Student Management </strong> Student Management using 
+Java , Xampp , MySQL. 
+          <button 
+onclick="openProject('https://github.com/Nidhishah21/JAVA_MICRO_PROJECT')">View
+ </button> 
+        </li> 
+      </ul> 
+    </section> 
+<button 
+onclick="window.open('https://drive.google.com/file/d/1ah9DE1aqUh-2dNRmOFhYb43
+ nlZADcdXB/view?usp=sharing', '_blank')"> 
+  
+�
+�
+ 
+</button> 
+ 
+</button> 
+ 
+ 
+ 
+  </div> 
+ 
+  
+  <script> 
+    function showAlert(message) { 
+ 
+      alert(message); 
+    } 
+ 
+    function openProject(link) { 
+      window.open(link, "_blank"); 
+    } 
+ 
+    const certificateLinks = { 
+      html: "https://drive.google.com/file/d/HTML_CERTIFICATE_LINK/view", 
+      css: "https://drive.google.com/file/d/CSS_CERTIFICATE_LINK/view", 
+      js: 
+"https://drive.google.com/file/d/1shuH0VV62rq2MwrNxQsNyE7VyS1J-yYo/view?usp=sh
+ aring", 
+      react: "https://drive.google.com/file/d/REACT_CERTIFICATE_LINK/view", 
+      c: 
+"https://drive.google.com/file/d/1Mm1Gxf52DS88wBqAH2Tz0CypXPuPP5MG/view?usp=sh
+ aring", 
+      
+    }; 
+ 
+    function openCertificate(skill) { 
+      const link = certificateLinks[skill]; 
+      if (link) window.open(link, "_blank"); 
+      else alert("Certificate not available yet for " + skill.toUpperCase()); 
+    } 
+ 
+    
+    
+  </script> 
+</body> 
+</html> 
+ 
